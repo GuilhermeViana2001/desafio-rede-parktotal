@@ -166,6 +166,6 @@ Como a faixa de mais de 8h é pequena, o risco de testar é baixo. O teste deve 
 
 #### Insight 4: Governança dos registros em aberto
 
-- Há **584 movimentações sem saída** (1,39% da base), todas com `valor_pago` zerado. Podem ser veículos ainda no pátio ou falhas de registro de saída (cancela, sensor, operação).
+- Há **584 movimentações sem saída** (1,39% da base), todas com `valor_pago` zerado. Podem ser veículos ainda no pátio ou falhas de registro de saída.
 
 **Recomendação:** criar um **alerta para registros abertos além de um tempo-limite** (por exemplo, acima do máximo observado de cerca de 13 horas) e rotina de conferência por unidade. Isso protege a receita contra perdas não registradas e evita que essas linhas contaminem indicadores como o ticket médio.
